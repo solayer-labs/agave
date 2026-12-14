@@ -280,7 +280,7 @@ dependencies = [
  "solana-keccak-hasher",
  "solana-logger",
  "solana-message",
- "solana-precompile-error",
+ "solana-precompile-error 3.0.0",
  "solana-pubkey",
  "solana-sdk-ids",
  "solana-secp256k1-program",
@@ -7503,7 +7503,7 @@ dependencies = [
  "ed25519-dalek",
  "solana-feature-set",
  "solana-instruction",
- "solana-precompile-error",
+ "solana-precompile-error 2.2.2",
  "solana-sdk-ids",
 ]
 
@@ -8689,12 +8689,21 @@ dependencies = [
 
 [[package]]
 name = "solana-precompile-error"
-version = "2.2.1"
+version = "2.2.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4ff64daa2933c22982b323d88d0cdf693201ef56ac381ae16737fd5f579e07d6"
+checksum = "4d87b2c1f5de77dfe2b175ee8dd318d196aaca4d0f66f02842f80c852811f9f8"
 dependencies = [
  "num-traits",
  "solana-decode-error",
+]
+
+[[package]]
+name = "solana-precompile-error"
+version = "3.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "cafcd950de74c6c39d55dc8ca108bbb007799842ab370ef26cf45a34453c31e1"
+dependencies = [
+ "num-traits",
 ]
 
 [[package]]
@@ -8707,7 +8716,7 @@ dependencies = [
  "solana-ed25519-program",
  "solana-feature-set",
  "solana-message",
- "solana-precompile-error",
+ "solana-precompile-error 2.2.2",
  "solana-pubkey",
  "solana-sdk-ids",
  "solana-secp256k1-program",
@@ -9543,7 +9552,7 @@ dependencies = [
  "solana-offchain-message",
  "solana-packet",
  "solana-poh-config",
- "solana-precompile-error",
+ "solana-precompile-error 2.2.2",
  "solana-precompiles",
  "solana-presigner",
  "solana-program",
@@ -9613,7 +9622,7 @@ dependencies = [
  "sha3",
  "solana-feature-set",
  "solana-instruction",
- "solana-precompile-error",
+ "solana-precompile-error 2.2.2",
  "solana-sdk-ids",
 ]
 
@@ -9639,7 +9648,7 @@ dependencies = [
  "openssl",
  "solana-feature-set",
  "solana-instruction",
- "solana-precompile-error",
+ "solana-precompile-error 2.2.2",
  "solana-sdk-ids",
 ]
 
